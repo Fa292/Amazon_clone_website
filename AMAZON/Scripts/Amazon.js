@@ -1,3 +1,4 @@
+import {cart} from "../Data/cart.js";
 
 let productsHtml = "";
 products.forEach((product) => {
@@ -33,6 +34,7 @@ products.forEach((product) => {
     
 });
 document.querySelector(".js-grid-container").innerHTML = productsHtml;
+let totalQuantity = 0;
 document.querySelectorAll(".js-add-to-cart").forEach((button) => {
     button.addEventListener("click", () => {
         const productId = button.dataset.productId;
@@ -56,10 +58,8 @@ document.querySelectorAll(".js-add-to-cart").forEach((button) => {
         
         
 
-        let totalQuantity = 0;
-        cart.forEach((item) => {
-            totalQuantity += item.quantity;
-        });
+        
+        totalQuantity += 1
         
         document.querySelector(".js-order-count").innerHTML = totalQuantity;
 
