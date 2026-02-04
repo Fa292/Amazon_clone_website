@@ -1,5 +1,6 @@
 import {cart} from "../Data/cart.js";
 import {products} from "../Data/products.js";
+import { formatCurrency } from "./utils/money.js";
 
 let productsHtml = "";
 products.forEach((product) => {
@@ -12,7 +13,7 @@ products.forEach((product) => {
             <img class="rating-image" src="./images/ratings/rating-${product.rating.stars * 10}.png" alt="">
             <div>${product.rating.count}</div>
         </div>
-        <div class="product-price">$${(product.priceCents / 100).toFixed(2)}</div>
+        <div class="product-price">$${formatCurrency(product.priceCents)}</div>
         <div class="quantity-container">
             <select class="quantity-selector" name="" id="">
                 <option value="1">1</option>

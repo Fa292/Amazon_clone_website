@@ -7,3 +7,14 @@ export const cart = [
       quantity: 1
     }
 ];
+
+export function removeFromCart(productId){
+  newCart = [];
+  cart.forEach((cartItem) => {
+    if (cartItem.productId != productId){
+      newCart.push(cartItem);
+    }
+  });
+  cart = newCart;
+
+}
