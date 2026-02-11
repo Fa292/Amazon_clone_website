@@ -1,1 +1,1 @@
-Project in Progress!
+Project currently in progress!
